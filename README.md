@@ -22,22 +22,6 @@ A beautiful, feature-rich Flutter application that delivers daily inspirational 
 
 ## ✨ Features
 
-### Core Features
-- 📖 **Quote of the Day**: Get random inspirational quotes from ZenQuotes API
-- ❤️ **Smart Favorites**: Save your favorite quotes with instant state management
-- 🤖 **AI-Powered Suggestions**: Groq AI generates personalized quote recommendations
-- 🎯 **Category Browsing**: Explore quotes by 8 different categories (Motivation, Inspiration, Success, etc.)
-- 🔄 **Share**: Share quotes with friends via social media
-- 📱 **Beautiful UI**: Modern, responsive design with smooth animations
-
-### Authentication
-- 📧 **Email/Password Login**: Secure authentication with Firebase
-- 🔐 **Email/Password Signup**: Easy account creation
-- 🔑 **Google Sign-In**: One-tap authentication with Google
-- 👤 **User Profiles**: Personalized user experience
-- 🚪 **Onboarding**: Beautiful onboarding screen for new users only
-
-### Smart Features
 - 💡 **Personalized Suggestions**: AI analyzes your liked quotes and suggests similar ones
 - 📊 **Preference Tracking**: System learns from your interactions
 - 🔄 **Smart Caching**: Firestore-based caching for instant loading
