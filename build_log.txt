@@ -1,0 +1,29 @@
+Running Gradle task 'assembleRelease'...                        
+e: file:///Users/yashshukla/Downloads/Quotes_app/android/app/build.gradle.kts:27:35: Unresolved reference: util
+e: file:///Users/yashshukla/Downloads/Quotes_app/android/app/build.gradle.kts:30:38: Unresolved reference: io
+
+FAILURE: Build failed with an exception.
+
+* Where:
+Build file '/Users/yashshukla/Downloads/Quotes_app/android/app/build.gradle.kts' line: 27
+
+* What went wrong:
+Script compilation errors:
+
+  Line 27:     val keystoreProperties = java.util.Properties()
+                                             ^ Unresolved reference: util
+
+  Line 30:         keystoreProperties.load(java.io.FileInputStream(keystorePropertiesFile))
+                                                ^ Unresolved reference: io
+
+2 errors
+
+* Try:
+> Run with --stacktrace option to get the stack trace.
+> Run with --info or --debug option to get more log output.
+> Run with --scan to get full insights.
+> Get more help at https://help.gradle.org.
+
+BUILD FAILED in 8s
+Running Gradle task 'assembleRelease'...                            9.2s
+Gradle task assembleRelease failed with exit code 1
